@@ -1,1 +1,15 @@
-# lingyi-api-notes
+# 灵枢 API 使用笔记
+
+一把密钥，调用多款大模型。这里记的都是用 API 时真会碰到的问题：报错是什么意思、账单怎么对、便宜和贵差在哪。大白话写，不堆术语。
+
+## 文章
+
+- [DataInspectionFailed 是咋回事？](docs/datainspectionfailed.md)——不是你的问题，是文字没到模型就被拦了
+
+## 关于灵枢
+
+- 官网：https://ai.lingapp.io/?aff=vrDV
+- Telegram 频道：https://t.me/lingyi_apiiii
+- X：@lingyi_api
+
+—— 灵一 ｜ API 中转 · 不降智
