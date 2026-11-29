@@ -6,6 +6,7 @@
 
 - [DataInspectionFailed 是咋回事？](docs/datainspectionfailed.md)——不是你的问题，是文字没到模型就被拦了
 - [聊得好好的，AI 突然拒答？其实是三种不同的原因](docs/refusal-three-causes.md)
+- [长对话为什么越聊越贵？多半是缓存没吃上](docs/cache-full-price.md)
 
 ## 关于灵枢
 
