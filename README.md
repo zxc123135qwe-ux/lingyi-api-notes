@@ -5,6 +5,7 @@
 ## 文章
 
 - [DataInspectionFailed 是咋回事？](docs/datainspectionfailed.md)——不是你的问题，是文字没到模型就被拦了
+- [聊得好好的，AI 突然拒答？其实是三种不同的原因](docs/refusal-three-causes.md)
 
 ## 关于灵枢
 
